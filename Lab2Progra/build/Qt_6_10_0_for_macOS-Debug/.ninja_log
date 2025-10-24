@@ -1,0 +1,10 @@
+# ninja log v6
+1	37	1761321591259940553	Lab2Progra_autogen/timestamp	128e3a6018386788
+1	37	1761321591259940553	Lab2Progra_autogen/mocs_compilation.cpp	128e3a6018386788
+1	37	1761321591259940553	/Users/brayanpinel/Documents/Laboratorio2/Lab2Progra/build/Qt_6_10_0_for_macOS-Debug/Lab2Progra_autogen/timestamp	128e3a6018386788
+1	37	1761321591259940553	/Users/brayanpinel/Documents/Laboratorio2/Lab2Progra/build/Qt_6_10_0_for_macOS-Debug/Lab2Progra_autogen/mocs_compilation.cpp	128e3a6018386788
+37	54	1761321591266047279	CMakeFiles/Lab2Progra.dir/Lab2Progra_autogen/mocs_compilation.cpp.o	b89ac0542c1c5256
+37	217	1761321591266303134	CMakeFiles/Lab2Progra.dir/book.cpp.o	45bb8862042f1e98
+37	340	1761321591266398934	CMakeFiles/Lab2Progra.dir/bookstore.cpp.o	b4edb750702e8e1b
+37	499	1761321591266208626	CMakeFiles/Lab2Progra.dir/main.cpp.o	b204147a8f6e3d00
+499	530	1761321591728502089	Lab2Progra	fb2381363e34ddbc
