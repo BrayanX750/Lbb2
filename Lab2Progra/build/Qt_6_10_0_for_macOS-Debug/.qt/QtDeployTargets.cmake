@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_Lab2Progra_FILE /Users/brayanpinel/Documents/Laboratorio2/Lab2Progra/build/Qt_6_10_0_for_macOS-Debug/Lab2Progra)
+set(__QT_DEPLOY_TARGET_Lab2Progra_TYPE EXECUTABLE)

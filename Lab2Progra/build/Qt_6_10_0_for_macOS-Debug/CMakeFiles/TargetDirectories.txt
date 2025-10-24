@@ -1,0 +1,9 @@
+/Users/brayanpinel/Documents/Laboratorio2/Lab2Progra/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/Lab2Progra.dir
+/Users/brayanpinel/Documents/Laboratorio2/Lab2Progra/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/edit_cache.dir
+/Users/brayanpinel/Documents/Laboratorio2/Lab2Progra/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/rebuild_cache.dir
+/Users/brayanpinel/Documents/Laboratorio2/Lab2Progra/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/list_install_components.dir
+/Users/brayanpinel/Documents/Laboratorio2/Lab2Progra/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/install.dir
+/Users/brayanpinel/Documents/Laboratorio2/Lab2Progra/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/install/local.dir
+/Users/brayanpinel/Documents/Laboratorio2/Lab2Progra/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/install/strip.dir
+/Users/brayanpinel/Documents/Laboratorio2/Lab2Progra/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/Lab2Progra_autogen_timestamp_deps.dir
+/Users/brayanpinel/Documents/Laboratorio2/Lab2Progra/build/Qt_6_10_0_for_macOS-Debug/CMakeFiles/Lab2Progra_autogen.dir
