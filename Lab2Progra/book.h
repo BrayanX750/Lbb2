@@ -8,12 +8,11 @@ class Book {
 public:
     std::string title;
     std::string author;
-    std::array<int, 13> isbn{}; // 13 dígitos: 0–9
-
+    std::array<int, 13> isbn{};
     Book();
     Book(std::string title, std::string author, std::array<int, 13> isbn);
 
-    // Orden natural: (title, author, isbn)
+
     bool operator<(const Book& other) const;
 };
 

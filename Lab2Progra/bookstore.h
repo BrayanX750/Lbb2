@@ -10,17 +10,25 @@
 class BookStore {
 public:
     std::vector<Book> catalogue;
-    std::list<std::string> audit;    // registros (más reciente primero)
+    std::list<std::string> audit;
 
-    BookStore(); // constructor
+    BookStore();
 
-    void insertBook(Book b);                          // inserta manteniendo orden por título
-    int  searchBookByTitle(const std::string& title); // búsqueda binaria real por título
-    int  searchBookByISBN(const std::string& isbn);   // búsqueda binaria real por ISBN
 
-    std::vector<int> sortIndicesByIsbn(const std::vector<Book>&) const;
-    static std::array<int,13> stringToIsbnArray(const std::string& input);
-    static std::string getCurrentTimestamp();
+    void insertBook(Book b);
+
+
+    int  searchBookByTitle(const std::string& title);
+
+
+    std::vector<int> sortIndicesByIsbn(const std::vector<Book>& books) const;
+
+
+    int  searchBookByISBN(const std::string& isbn);
+
+
+    static std::array<int, 13> stringToIsbnArray(const std::string& input);
+    static std::string          getCurrentTimestamp();
 };
 
 #endif // BOOKSTORE_H
